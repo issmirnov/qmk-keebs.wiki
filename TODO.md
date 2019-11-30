@@ -1,0 +1,2 @@
+- https://about.houqp.me/posts/rusty-c/
+  - Could be an interesting approach, if I want to learn rust.
